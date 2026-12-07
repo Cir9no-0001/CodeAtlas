@@ -337,5 +337,11 @@
   },
   "longest-palindrome.cpp": {
     "first_seen": "2026-11-10 22:13:33 EST"
+  },
+  "single-number.cpp": {
+    "first_seen": "2026-12-07 00:50:35 EST"
+  },
+  "first-matching-character-from-both-ends.cpp": {
+    "first_seen": "2026-12-07 00:50:35 EST"
   }
 }

@@ -337,5 +337,11 @@
   },
   "longest-palindrome.cpp": {
     "notes": ""
+  },
+  "single-number.cpp": {
+    "notes": ""
+  },
+  "first-matching-character-from-both-ends.cpp": {
+    "notes": ""
   }
 }
